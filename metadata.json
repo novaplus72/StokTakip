@@ -1,0 +1,6 @@
+{
+  "name": "Oğuz Market",
+  "description": "Marketler için ürünlerin son kullanma tarihlerini takip eden, uyarı veren, ve güçlü bir barkod tarayıcı ile stok girişlerini hızlandıran envanter yönetim sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
